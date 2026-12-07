@@ -1,0 +1,92 @@
+{
+ "run": "base_s0",
+ "split": "val",
+ "imgsz": 416,
+ "conf": 0.001,
+ "classes": [
+  {
+   "class": "helmet",
+   "instances": 346,
+   "ap50": 0.6703,
+   "ap50_95": 0.4767,
+   "recall": 0.6073
+  },
+  {
+   "class": "gloves",
+   "instances": 387,
+   "ap50": 0.6594,
+   "ap50_95": 0.4381,
+   "recall": 0.559
+  },
+  {
+   "class": "vest",
+   "instances": 370,
+   "ap50": 0.8056,
+   "ap50_95": 0.5823,
+   "recall": 0.7419
+  },
+  {
+   "class": "boots",
+   "instances": 521,
+   "ap50": 0.6704,
+   "ap50_95": 0.4638,
+   "recall": 0.6142
+  },
+  {
+   "class": "goggles",
+   "instances": 145,
+   "ap50": 0.6851,
+   "ap50_95": 0.3055,
+   "recall": 0.6276
+  },
+  {
+   "class": "Person",
+   "instances": 476,
+   "ap50": 0.9188,
+   "ap50_95": 0.7103,
+   "recall": 0.8718
+  },
+  {
+   "class": "no_helmet",
+   "instances": 135,
+   "ap50": 0.4788,
+   "ap50_95": 0.2849,
+   "recall": 0.437
+  },
+  {
+   "class": "no_goggle",
+   "instances": 68,
+   "ap50": 0.0034,
+   "ap50_95": 0.0008,
+   "recall": 0.0
+  },
+  {
+   "class": "no_gloves",
+   "instances": 216,
+   "ap50": 0.4841,
+   "ap50_95": 0.29,
+   "recall": 0.4213
+  },
+  {
+   "class": "no_boots",
+   "instances": 155,
+   "ap50": 0.5999,
+   "ap50_95": 0.398,
+   "recall": 0.5161
+  },
+  {
+   "class": "forklift",
+   "instances": 70,
+   "ap50": 0.8497,
+   "ap50_95": 0.507,
+   "recall": 0.76
+  },
+  {
+   "class": "no_vest",
+   "instances": 105,
+   "ap50": 0.61,
+   "ap50_95": 0.4467,
+   "recall": 0.5619
+  }
+ ]
+}
