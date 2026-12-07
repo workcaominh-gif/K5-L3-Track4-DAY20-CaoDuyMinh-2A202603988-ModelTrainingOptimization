@@ -29,5 +29,6 @@ cfg_args() {
 case ${1:-} in
   stage1) for c in base wsd hsv lpft; do run ${c}_s0 $(cfg_args $c); done;;
   seed1)  for c in base ${2:?cfg}; do run ${c}_s1 $(cfg_args $c); done;;
+  seed2)  for c in base ${2:?cfg}; do run ${c}_s2 $(cfg_args $c); done;;
   *) echo "usage: $0 stage1 | seed1 <cfg>"; exit 1;;
 esac

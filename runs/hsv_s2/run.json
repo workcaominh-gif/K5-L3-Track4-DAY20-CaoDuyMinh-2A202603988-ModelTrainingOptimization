@@ -1,0 +1,35 @@
+{
+ "name": "hsv_s2",
+ "model": "yolo26n.pt",
+ "schedule": "linear",
+ "decay": 0.2,
+ "lpft": 0,
+ "args": {
+  "hsv_v": 0.6,
+  "hsv_s": 0.9,
+  "data": "data/construction-ppe/data.yaml",
+  "epochs": 20,
+  "imgsz": 416,
+  "batch": 16,
+  "optimizer": "AdamW",
+  "lr0": 0.002,
+  "workers": 4,
+  "seed": 2,
+  "device": "mps",
+  "plots": true
+ },
+ "data_sha256": "f9679d2a2c7b4a35202d03aaf44b27134b79afb13df583ecea1252665a2c9e6f",
+ "data_splits_sha256": {
+  "train": "17b66fae25f792be2800af6aaa4828cb4ba4efb5bfe7ac54a60030a7cc9b81f3",
+  "val": "975f195ef28120f8b1180431922fac4495bb555c6a1ca2ca97ebbd466158c9f5"
+ },
+ "env": {
+  "python": "3.12.2",
+  "torch": "2.15.0",
+  "ultralytics": "8.4.226",
+  "device": "mps",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "git": "9e0273a-dirty"
+ },
+ "minutes": 17.76
+}
