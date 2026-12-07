@@ -21,7 +21,7 @@
 ![Đường cong train và val của base_s0](runs/base_s0/n20_curves.png)
 
 - **Chưa hội tụ (underfit nhẹ), không overfit.** Ở base_s0, train box loss giảm từ 1.89 xuống 1.43; val box loss giảm từ 2.28 xuống 1.38 và từ epoch 12 luôn thấp hơn train; val mAP50-95 vẫn tăng đến epoch cuối (0.406 ở epoch 19, 0.409 ở epoch 20; `plots.py` báo "still climbing, more epochs should pay"). Val loss không tăng lại nên không có dấu hiệu overfit. LR không quá cao: loss giảm đều, không dao động.
-- **Lỗi theo lớp** (`model.val` trên base_s0, mAP50-95 từng lớp): Person 0.710 và vest 0.582 tốt nhất; goggles 0.306, no_helmet 0.285, no_gloves 0.290 yếu; **no_goggle 0.001** (68 instance trong val, precision 1.0 nhưng recall 0: model gần như không bao giờ dự đoán lớp này). Các lớp "no_*" và vật nhỏ (goggles, gloves, boots) khó hơn.
+- **Lỗi theo lớp** (`runs/base_s0/eval_val_perclass.json`, `model.val` trên base_s0, mAP50-95 từng lớp): Person 0.710 và vest 0.582 tốt nhất; goggles 0.306, no_helmet 0.285, no_gloves 0.290 yếu; **no_goggle 0.001** (68 instance trong val, recall 0.0: model gần như không bao giờ dự đoán đúng lớp này). Các lớp "no_*" và vật nhỏ (goggles, gloves, boots) khó hơn.
 - **Ảnh lỗi trên val** (cùng 16 ảnh; nhãn thật rồi dự đoán của base_s0):
 
 ![Nhãn thật trên val, base_s0](figures/base_s0_val_labels.jpg)

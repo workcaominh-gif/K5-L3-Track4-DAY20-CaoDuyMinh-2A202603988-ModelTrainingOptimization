@@ -1,0 +1,34 @@
+{
+ "run": "base_s0",
+ "split": "val",
+ "note": "per-class from model.val conf=0.001 imgsz=416 (diagnosis, mục 3)",
+ "map50_95": 0.4086725255247722,
+ "per_class_map50_95": {
+  "helmet": 0.4767,
+  "gloves": 0.4381,
+  "vest": 0.5823,
+  "boots": 0.4638,
+  "goggles": 0.3055,
+  "Person": 0.7103,
+  "no_helmet": 0.2849,
+  "no_goggle": 0.0008,
+  "no_gloves": 0.29,
+  "no_boots": 0.398,
+  "forklift": 0.507,
+  "no_vest": 0.4467
+ },
+ "per_class_recall": {
+  "helmet": 0.6073,
+  "gloves": 0.559,
+  "vest": 0.7419,
+  "boots": 0.6142,
+  "goggles": 0.6276,
+  "Person": 0.8718,
+  "no_helmet": 0.437,
+  "no_goggle": 0.0,
+  "no_gloves": 0.4213,
+  "no_boots": 0.5161,
+  "forklift": 0.76,
+  "no_vest": 0.5619
+ }
+}
